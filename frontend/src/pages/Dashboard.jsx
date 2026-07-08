@@ -8,7 +8,7 @@ import ContractChat from '../components/ContractChat';
 import NegotiationLetterPanel from '../components/NegotiationLetterPanel';
 import ComparePage from './ComparePage';
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:4000';
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || '/api';
 
 const RISK_BADGE = {
   Low: 'text-emerald-400 border-emerald-500/30 bg-emerald-500/10',

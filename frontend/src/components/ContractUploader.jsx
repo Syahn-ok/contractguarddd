@@ -18,7 +18,7 @@ import { UploadCloud, FileImage, ScanLine, CheckCircle2, XCircle, ShieldAlert } 
 export default function ContractUploader({
   userId,
   userEmail,
-  apiBaseUrl = import.meta.env.VITE_API_BASE_URL || 'http://localhost:4000',
+  apiBaseUrl = import.meta.env.VITE_API_BASE_URL || '/api',
   onAnalysisComplete,
 }) {
   // phases: "idle" | "dragging" | "scanning" | "success" | "error"

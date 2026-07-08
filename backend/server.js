@@ -98,9 +98,13 @@ process.on('uncaughtException', (err) => {
   console.error('[UNCAUGHT EXCEPTION]', err);
 });
 
-app.listen(PORT, () => {
-  console.log(`🛡️  ContractGuard backend listening on http://localhost:${PORT}`);
-  console.log(`   Allowed CORS origins: ${allowedOrigins.join(', ')}`);
-});
+if (process.env.VERCEL) {
+  module.exports = app;
+} else {
+  app.listen(PORT, () => {
+    console.log(`🛡️  ContractGuard backend listening on http://localhost:${PORT}`);
+    console.log(`   Allowed CORS origins: ${allowedOrigins.join(', ')}`);
+  });
+}
 
 module.exports = app;
